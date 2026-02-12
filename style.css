@@ -1,0 +1,185 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+header {
+    background: #3e2723;
+    color: white;
+    padding: 20px 40px;
+    position: sticky;
+    top: 0;
+}
+
+.header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    position: relative;
+}
+
+.logo::after {
+    content: "☕";
+    margin-left: 8px;
+}
+
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    position: relative;
+}
+
+nav a::before {
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: orange;
+}
+
+nav a:hover::before {
+    width: 100%;
+}
+
+
+.hero {
+    height: 300px;
+    background: #6d4c41;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.hero h1 {
+    margin-bottom: 15px;
+}
+
+
+.btn {
+    padding: 12px 25px;
+    background: orange;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.btn:hover {
+    background: #ff9800;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+
+.menu {
+    padding: 40px;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-between;
+}
+
+.card {
+    width: 30%;
+    background: #efebe9;
+    padding: 20px;
+    text-align: center;
+    border: 2px solid #d7ccc8;
+    position: relative;
+    border-radius: 10px;
+
+}
+.card:nth-child(2)::after {
+    content: "HIT";
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    background-color: red;
+    padding: 3px 8px;
+    border-radius: 4px;
+    transform: rotate(-10deg);
+    text-shadow: 2px 2px 2px rgba(0,0,0,0.5);
+}
+
+.card::after {
+    content: "★";
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    color: orange;
+}
+
+.card:nth-child(2) {
+    background: #d7ccc8;
+}
+
+.contact {
+    padding: 40px;
+    background: #f5f5f5;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    gap: 15px;
+    
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #999;
+    border-radius: 10px;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border: 2px solid orange;
+}
+
+
+footer {
+    background: #3e2723;
+    color: white;
+    text-align: center;
+    padding: 20px;
+
+}
+a{
+    background: #3e2723;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+}
+img{
+    width: 20px;
+    vertical-align:bottom;
+}
+.link_bio:hover{
+    color: black;
+}
